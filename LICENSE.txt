@@ -1,0 +1,23 @@
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 [Copyright Holder]. All rights reserved.
+
+This software, including its source code, design, user interface, documentation,
+prompts, workflows, and related materials (the "Software"), is proprietary.
+
+No permission is granted to any person or organization to use, copy, reproduce,
+modify, adapt, publish, distribute, sublicense, sell, or create derivative works
+from the Software, in whole or in part, without prior written permission from
+the copyright holder.
+
+Unauthorized copying, redistribution, modification, or commercial use is
+prohibited.
+
+The Software is provided "AS IS", without warranty of any kind, express or
+implied, to the maximum extent permitted by applicable law.
+
+This notice does not transfer ownership or grant any license by implication,
+estoppel, or otherwise. All rights not expressly granted in a separate written
+agreement are reserved by the copyright holder.
+
+For permission requests, contact: [Your Contact Email]
